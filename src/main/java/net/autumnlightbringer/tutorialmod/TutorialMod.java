@@ -1,5 +1,7 @@
 package net.autumnlightbringer.tutorialmod;
 
+import net.autumnlightbringer.tutorialmod.block.ModBlocks;
+import net.autumnlightbringer.tutorialmod.item.ModItemGroups;
 import net.autumnlightbringer.tutorialmod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -13,5 +15,7 @@ public class TutorialMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
+		ModItemGroups.registerItemGroups();
 	}
 }

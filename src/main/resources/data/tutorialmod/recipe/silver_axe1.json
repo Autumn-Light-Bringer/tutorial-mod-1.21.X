@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "hvv_items_axe",
+  "pattern": [
+    " ##",
+    " /#",
+    " / "
+  ],
+  "key": {
+    "#": {
+      "item": "tutorialmod:silver_ingot"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "tutorialmod:silver_axe"
+  }
+}

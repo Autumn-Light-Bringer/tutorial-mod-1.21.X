@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "hvv_items",
+  "ingredients": [
+    {
+      "item": "tutorialmod:silver_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "tutorialmod:silver_ingot"
+  }
+}

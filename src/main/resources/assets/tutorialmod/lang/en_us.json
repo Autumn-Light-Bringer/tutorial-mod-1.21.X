@@ -1,4 +1,23 @@
 {
   "item.tutorialmod.demonic_book": "Demonic Book",
-  "item.tutorialmod.divine_book": "Divine Book"
+  "item.tutorialmod.divine_book": "Divine Book",
+  "item.tutorialmod.raw_silver": "Raw Silver",
+  "item.tutorialmod.silver_ingot": "Silver Ingot",
+
+  "item.tutorialmod.silver_sword": "Silver Sword",
+  "item.tutorialmod.silver_pickaxe": "Silver Pickaxe",
+  "item.tutorialmod.silver_axe": "Silver Axe",
+  "item.tutorialmod.silver_shovel": "Silver Shovel",
+  "item.tutorialmod.silver_hoe": "Silver Hoe",
+  "item.tutorialmod.silver_helmet": "Silver Helmet",
+  "item.tutorialmod.silver_chestplate": "Silver Chestplate",
+  "item.tutorialmod.silver_leggings": "Silver Leggings",
+  "item.tutorialmod.silver_boots": "Silver Boots",
+
+  "block.tutorialmod.silver_block": "Silver Block",
+  "block.tutorialmod.silver_ore": "Silver Ore",
+  "block.tutorialmod.deepslate_silver_ore": "Deepslate Silver Ore",
+
+  "itemgroup.tutorialmod.hvv_items": "HVV Items",
+  "itemgroup.tutorialmod.hvv_blocks": "HVV Blocks"
 }

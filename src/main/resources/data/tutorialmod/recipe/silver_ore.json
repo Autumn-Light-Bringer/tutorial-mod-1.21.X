@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.2,
+  "cookingtime": 200,
+  "group": "hvv_items",
+  "ingredient":{
+    "item": "tutorialmod:silver_ore"
+  },
+  "result": {
+    "count": 1,
+    "id": "tutorialmod:silver_ingot"
+  }
+}

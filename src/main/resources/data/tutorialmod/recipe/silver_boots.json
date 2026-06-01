@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "tutorialmod:silver_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "tutorialmod:silver_boots"
+  }
+}

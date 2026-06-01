@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "hvv_items",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "tutorialmod:silver_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "tutorialmod:silver_block"
+  }
+}

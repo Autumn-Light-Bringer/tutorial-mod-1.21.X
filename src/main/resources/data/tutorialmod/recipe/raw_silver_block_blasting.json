@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:smelting",
+  "type": "minecraft:blasting",
   "category": "misc",
   "experience": 0.2,
   "cookingtime": 200,
   "group": "hvv_items",
   "ingredient":{
-    "item": "tutorialmod:silver_ore"
+    "item": "tutorialmod:raw_silver_block"
   },
   "result": {
     "count": 1,

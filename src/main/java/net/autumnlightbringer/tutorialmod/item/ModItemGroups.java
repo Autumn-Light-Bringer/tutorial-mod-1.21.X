@@ -25,6 +25,7 @@ public class ModItemGroups {
                         entries.add(ModItems.SILVER_AXE);
                         entries.add(ModItems.SILVER_SHOVEL);
                         entries.add(ModItems.SILVER_HOE);
+
                         entries.add(ModItems.SILVER_HELMET);
                         entries.add(ModItems.SILVER_CHESTPLATE);
                         entries.add(ModItems.SILVER_LEGGINGS);
@@ -35,8 +36,8 @@ public class ModItemGroups {
             FabricItemGroup.builder().icon(()-> new ItemStack(ModBlocks.SILVER_BLOCK))
                     .displayName(Text.translatable("itemgroup.tutorialmod.hvv_blocks"))
                     .entries((displayContext, entries) -> {
-                        entries.add(ModBlocks.SILVER_ORE);
-                        entries.add(ModBlocks.DEEPSLATE_SILVER_ORE);
+                        entries.add(ModBlocks.RAW_SILVER_BLOCK);
+                        entries.add(ModBlocks.RAW_DEEPSLATE_SILVER_block);
                         entries.add(ModBlocks.SILVER_BLOCK);
                     }).build());
 

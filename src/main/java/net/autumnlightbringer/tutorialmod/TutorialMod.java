@@ -3,6 +3,7 @@ package net.autumnlightbringer.tutorialmod;
 import net.autumnlightbringer.tutorialmod.block.ModBlocks;
 import net.autumnlightbringer.tutorialmod.item.ModItemGroups;
 import net.autumnlightbringer.tutorialmod.item.ModItems;
+import net.autumnlightbringer.tutorialmod.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -17,5 +18,7 @@ public class TutorialMod implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 		ModItemGroups.registerItemGroups();
-	}
+
+		ModWorldGeneration.generateModWorldGen();
+    }
 }

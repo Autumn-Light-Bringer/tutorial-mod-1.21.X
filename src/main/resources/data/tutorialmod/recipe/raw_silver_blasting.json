@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:smelting",
+  "type": "minecraft:blasting",
   "category": "misc",
   "experience": 0.2,
-  "cookingtime": 200,
+  "cookingtime": 100,
   "group": "hvv_items",
   "ingredient":{
-    "item": "tutorialmod:deepslate_silver_ore"
+    "item": "tutorialmod:raw_silver"
   },
   "result": {
     "count": 1,

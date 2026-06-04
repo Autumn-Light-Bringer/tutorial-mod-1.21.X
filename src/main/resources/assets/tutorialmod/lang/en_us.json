@@ -15,8 +15,8 @@
   "item.tutorialmod.silver_boots": "Silver Boots",
 
   "block.tutorialmod.silver_block": "Silver Block",
-  "block.tutorialmod.silver_ore": "Silver Ore",
-  "block.tutorialmod.deepslate_silver_ore": "Deepslate Silver Ore",
+  "block.tutorialmod.raw_silver_block": "Silver Ore",
+  "block.tutorialmod.raw_deepslate_silver_block": "Deepslate Silver Ore",
 
   "itemgroup.tutorialmod.hvv_items": "HVV Items",
   "itemgroup.tutorialmod.hvv_blocks": "HVV Blocks"
